@@ -43,7 +43,7 @@ smart IoT solutions, embedded systems, and AI-powered projects.
 - Visual Studio Code
 
 
-## 📚 Currently Learning
+##  Currently Learning
 
 ### Full-Stack Development
 - Advanced JavaScript
@@ -71,15 +71,15 @@ smart IoT solutions, embedded systems, and AI-powered projects.
 
 ## Featured Projects
 
-### 💻 Full-Stack Development
+### Full-Stack Development
 - **Student Grade Calculator** – Web application using HTML, CSS, JavaScript, Python Flask and SQLite.
 - More full-stack projects coming soon.
 
-### ⚡ IoT Projects
+###  IoT Projects
 - **Arduino Projects** – Electronics and microcontroller-based projects.
 - **Smart IoT Systems** – Practical IoT project development.
 
-### 🤖 AI Projects
+###  AI Projects
 - **AI-Powered Applications** – Exploring applications built with Artificial Intelligence.
 - More AI projects coming soon.
 
@@ -87,6 +87,26 @@ smart IoT solutions, embedded systems, and AI-powered projects.
 - C++ programming exercises and mini projects.
 ---
 
-## Connect With Me
+---
+
+## GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Niraj-dev12&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Niraj-dev12&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+## GitHub Contribution Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Niraj-dev12&theme=tokyonight&hide_border=true)
+
+---
+
+##  Connect With Me
 
 - GitHub: [Niraj-dev12](https://github.com/Niraj-dev12)
+
+---
+
+Always Learning | Always Building | Always Improving
