@@ -3,7 +3,12 @@
 
 ### Computer Science Undergraduate
 
-Learning Programming, Software Development & Technology.
+**Aspiring Full-Stack Developer | IoT & Embedded Systems Enthusiast | AI Explorer**
+
+I'm passionate about building software applications,
+smart IoT solutions, embedded systems, and AI-powered projects.
+
+---
 
 ---
 
