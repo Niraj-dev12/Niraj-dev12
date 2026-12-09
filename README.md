@@ -43,13 +43,30 @@ smart IoT solutions, embedded systems, and AI-powered projects.
 - Visual Studio Code
 
 
-
 ## 📚 Currently Learning
 
-- Data Structures & Algorithms
-- Web Development
-- Software Engineering
+### Full-Stack Development
+- Advanced JavaScript
+- Python Flask
+- REST API Development
+- Database Management
+- Frontend & Backend Integration
 
+### IoT & Embedded Systems
+- Arduino Programming
+- ESP32 Development
+- Sensors & Microcontrollers
+- Embedded C++
+
+### Artificial Intelligence
+- AI Fundamentals
+- Machine Learning Basics
+- AI-Powered Applications
+
+### Computer Science
+- Data Structures & Algorithms
+- Object-Oriented Programming
+- Software Engineering
 ---
 
 ## 💻 Projects
