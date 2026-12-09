@@ -1,5 +1,5 @@
 
-# Hi, I'm Niraj 👋
+# Hi, I'm Niraj 
 
 ### Computer Science Undergraduate
 
@@ -69,14 +69,24 @@ smart IoT solutions, embedded systems, and AI-powered projects.
 - Software Engineering
 ---
 
-## 💻 Projects
+## Featured Projects
 
-- Arduino Projects
-- C++ Programming Projects
-- Mini Software Projects
+### 💻 Full-Stack Development
+- **Student Grade Calculator** – Web application using HTML, CSS, JavaScript, Python Flask and SQLite.
+- More full-stack projects coming soon.
 
+### ⚡ IoT Projects
+- **Arduino Projects** – Electronics and microcontroller-based projects.
+- **Smart IoT Systems** – Practical IoT project development.
+
+### 🤖 AI Projects
+- **AI-Powered Applications** – Exploring applications built with Artificial Intelligence.
+- More AI projects coming soon.
+
+### 🔧 C++ Programming
+- C++ programming exercises and mini projects.
 ---
 
-## 📫 Connect With Me
+## Connect With Me
 
 - GitHub: [Niraj-dev12](https://github.com/Niraj-dev12)
