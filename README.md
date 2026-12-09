@@ -9,18 +9,40 @@ I'm passionate about building software applications,
 smart IoT solutions, embedded systems, and AI-powered projects.
 
 ---
+## 🛠️ Technical Skills
 
----
-
-## 🛠️ Skills
-
+### Programming Languages
+- C
 - C++
-- C Programming
-- HTML
-- Git & GitHub
-- Arduino Programming
+- Python
+- Java
+- JavaScript
 
----
+### Frontend Development
+- HTML5
+- CSS3
+- JavaScript
+
+### Backend Development
+- Python
+- Flask
+- REST APIs
+
+### Database
+- SQLite
+- SQL
+
+### IoT & Embedded Systems
+- Arduino
+- ESP32
+- Embedded C++
+
+### Tools
+- Git
+- GitHub
+- Visual Studio Code
+
+
 
 ## 📚 Currently Learning
 
